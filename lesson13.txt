@@ -1,0 +1,42 @@
+import random
+
+# Размеры матриц (можно менять)
+rows = 10
+cols = 10
+
+# Создание первой матрицы
+matrix_1 = []
+for i in range(rows):
+    row = []
+    for j in range(cols):
+        row.append(random.randint(-200, 200))
+    matrix_1.append(row)
+
+# Создание второй матрицы
+matrix_2 = []
+for i in range(rows):
+    row = []
+    for j in range(cols):
+        row.append(random.randint(-200, 200))
+    matrix_2.append(row)
+
+# Сложение матриц
+matrix_3 = []
+for i in range(rows):
+    row = []
+    for j in range(cols):
+        row.append(matrix_1[i][j] + matrix_2[i][j])
+    matrix_3.append(row)
+
+# Вывод матриц
+print("Matrix 1:")
+for row in matrix_1:
+    print(row)
+
+print("\nMatrix 2:")
+for row in matrix_2:
+    print(row)
+
+print("\nMatrix 3 (Matrix 1 + Matrix 2):")
+for row in matrix_3:
+    print(row)
